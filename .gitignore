@@ -1,0 +1,2 @@
+# Ignore any artifacts placed in a "local" directory
+**/local/**
